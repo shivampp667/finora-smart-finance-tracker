@@ -1,0 +1,1 @@
+import app from './api/index.js';import express from 'express';import path from 'node:path';app.use(express.static('dist'));app.get('*',(req,res)=>res.sendFile(path.resolve('dist/index.html')));app.listen(process.env.PORT||3001,()=>console.log('Finora server running'));
