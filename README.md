@@ -5,6 +5,11 @@
 **Track smarter. Budget better. Save with purpose.**
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+<p align="center">
+  <a href="https://finora-smart-finance-tracker.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Finora-7C3AED?style=for-the-badge&logo=vercel" alt="Live Demo"/>
+  </a>
+</p>
 
 </div>
 
