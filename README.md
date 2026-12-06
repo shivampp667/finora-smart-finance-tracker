@@ -1,4 +1,12 @@
-# Finora · Smart Finance Tracker
+<div align="center">
+
+# Finora — Smart Finance Tracker
+
+**Track smarter. Budget better. Save with purpose.**
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+</div>
 
 A responsive personal finance dashboard with React, TypeScript, Node.js, Express and PostgreSQL. Track manually entered income and expenses, monthly budgets and savings goals in INR.
 
@@ -9,6 +17,33 @@ A responsive personal finance dashboard with React, TypeScript, Node.js, Express
 - Transaction search, type filter and CSV export
 - Budget utilization and manually updated savings progress
 - Responsive layout, dark/light themes and local-only sample demo
+
+## Technology stack
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, custom CSS |
+| Visualization | Recharts |
+| Backend | Node.js, Express |
+| Database | PostgreSQL |
+| Authentication | JWT, bcrypt |
+| Hosting | Vercel |
+
+## Project structure
+
+```text
+finora-smart-finance-tracker/
+├── api/index.js
+├── src/main.tsx
+├── src/style.css
+├── server.js
+├── index.html
+├── package.json
+├── vite.config.js
+├── vercel.json
+├── .env.example
+└── README.md
+```
 
 ## Run locally
 1. Install Node.js 22 and create a PostgreSQL database (Neon or local PostgreSQL).
@@ -27,3 +62,10 @@ Portfolio prototype, not a bank or production financial service. No bank sync, p
 
 ## Suggested smoke test
 Open demo, add/edit/delete a transaction, change reporting month, create a budget and goal, export CSV, toggle theme. With a configured database, sign up, sign out, sign in and verify persistence; use a second account to confirm isolation.
+
+
+## Author
+
+**Shivam Kumar**
+
+[GitHub](https://github.com/shivampp667) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-468743319/) · [Portfolio](https://shivam-developer-portfolio-one.vercel.app/)
