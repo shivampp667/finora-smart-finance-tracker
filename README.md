@@ -62,7 +62,11 @@ Portfolio prototype, not a bank or production financial service. No bank sync, p
 
 ## Suggested smoke test
 Open demo, add/edit/delete a transaction, change reporting month, create a budget and goal, export CSV, toggle theme. With a configured database, sign up, sign out, sign in and verify persistence; use a second account to confirm isolation.
-
+<p align="center">
+  <a href="https://finora-smart-finance-tracker.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Finora-7C3AED?style=for-the-badge&logo=vercel" alt="Live Demo"/>
+  </a>
+</p>
 
 ## Author
 
