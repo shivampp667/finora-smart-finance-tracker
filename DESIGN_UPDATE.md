@@ -1,0 +1,33 @@
+# Finora visual upgrade
+
+This is a separate upgraded copy of the original Finora source archive, not an update to the remote GitHub repository.
+
+## Highlights
+- Cursor-controlled ambient lighting and perspective tilt on the login artwork
+- Floating CSS 3D-style finance card, rupee tokens, orbital rings and animated chart illustration
+- Dashboard metric card tilt, responsive glass-like panels, refreshed charts, sidebar, forms and modal
+- Existing dark/light theme and responsive layout retained
+- Reduced-motion preference respected; no extra runtime dependency
+- Existing frontend financial logic, API, database, authentication and deployment files retained
+
+The login card's amount is illustrative, not a live balance.
+
+## Apply to existing project
+Keep your existing project, environment files, Git history, README, documentation and CI.
+Copy only these two files over the matching paths:
+- src/main.tsx
+- src/style.css
+
+Alternatively, run the complete project in this archive using npm ci and npm run dev. For real account mode configure your existing DATABASE_URL and JWT_SECRET privately. The local sample demo does not require a configured database. Never upload .env.
+
+For submission, retain the previously prepared Markdown files and workflow in the existing repository; this archive does not replace them.
+
+## Verification
+npm install and npm run build successfully completed on 2026-12-20 (Node 24, Vite build). The build emitted a bundle-size warning, not a build failure. Interactive browser and authentication/database regression tests were not run on the upgraded version. Test demo mode, CRUD, navigation, theme, mobile layout, reduced-motion behavior and production deployment before submitting.
+
+## Commit after verifying
+git add src/main.tsx src/style.css
+git commit -m "Upgrade Finora interface with responsive 3D motion"
+git push origin main
+
+Optional: commit the generated package-lock.json if adopting the tested dependency resolution.
