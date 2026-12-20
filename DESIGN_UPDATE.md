@@ -31,3 +31,13 @@ git commit -m "Upgrade Finora interface with responsive 3D motion"
 git push origin main
 
 Optional: commit the generated package-lock.json if adopting the tested dependency resolution.
+
+## Midnight Jade refinement (latest)
+- Replaced the purple palette with midnight blue, jade/teal accents and restrained gold highlights.
+- Matched light mode to the new palette; added a theme switch directly to login.
+- Retained pointer-follow lighting, 3D-style floating scene and reduced-motion support.
+- Cash flow charts use separate named income and expense colors, with a visible legend.
+- Monthly net savings card shows an actual computed savings rate when monthly income is positive; its progress bar is clamped between 0 and 100%.
+- Spending categories retain their assigned color when other categories are filtered out.
+
+The updated Vite production build succeeded; it reports the existing large-chunk warning. Browser, mobile and account-mode regression checks still need to be performed. This archive preserves the original backend.
