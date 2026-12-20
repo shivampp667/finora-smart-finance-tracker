@@ -50,3 +50,12 @@ The updated Vite production build succeeded; it reports the existing large-chunk
 - Mobile menu now has a dismissible backdrop and accessible expanded state; active navigation is announced.
 - This is an original finance application design, not a reproduction of an Apple product.
 - Production build succeeded on 2026-12-20. Existing large bundle warning remains; browser visual and authenticated account regression checks have not been performed.
+
+## Ice Glass wallpaper edition (latest)
+- Light mode now uses cool white, silver and ice-blue accents instead of warm bronze or gold.
+- Graphite/cobalt dark palette remains intact. Its wallpaper layer is darker and less opaque.
+- Original generated abstract glass wallpaper is included locally as src/assets/ice-glass-wallpaper.webp (~35 KB); no third-party image URLs or runtime calls.
+- Wallpaper is applied in both login and dashboard backgrounds; cursor-follow ambient lighting and the floating 3D scene are retained.
+- Production build passed; previous large JavaScript chunk warning remains. Actual interactive and account-mode testing and deployment remain pending.
+
+When applying to the existing GitHub project, copy the entire src folder (including the new assets subfolder) rather than just the two source files. Keep the repository's existing README, required Markdown files, CI, environment configuration and Git history.

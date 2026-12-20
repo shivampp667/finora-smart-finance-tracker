@@ -298,3 +298,80 @@ table tbody tr:hover{background:var(--tint-soft)}
   article{border-radius:20px;backdrop-filter:none}.metrics article{padding:13px}
 }
 @media(prefers-reduced-motion:reduce){body:before,.auth-art:before{background:none!important}.scene-depth,.metrics article{transform:none!important}}
+
+/* Ice Glass: cool light palette independently from the existing graphite/cobalt dark mode. */
+:root[data-theme=light]{
+  --bg:#f0f5fc;
+  --panel:#ffffff;
+  --glass:rgba(255,255,255,.88);
+  --line:#d6e2f1;
+  --text:#17263c;
+  --muted:#51647d;
+  --input:#f4f8ff;
+  --accent:#2464bd;
+  --primary-start:#347fe6;
+  --primary-end:#245cc3;
+  --primary-hover:#286bce;
+  --primary-shadow:#366fe52e;
+  --tint:#4e8be1;
+  --tint-soft:#4e8be116;
+  --tint-border:#4e8be135;
+  --tint-glow:#8eb9f23b;
+  --ambient-one:rgba(115,177,255,.25);
+  --ambient-two:rgba(173,210,249,.17);
+  --ambient-three:rgba(143,179,231,.14);
+  --shadow:0 12px 38px rgba(55,88,141,.09);
+  --chart-income:#087959;
+  --chart-expense:#b85a35;
+  --chart-axis:#526680;
+  --gold:#2866b7;
+  --art-base:#f1f7ff;
+  --art-text:#17263c;
+  --art-muted:#526880;
+  --art-accent:#276acb;
+  --art-grad-a:#dcecff;
+  --art-grad-b:#dfe8f8;
+  --art-grid:#8ca8cd;
+  --art-glow:#8cbcff55;
+  --card-a:#d8e9ff;
+  --card-b:#85b2ea;
+  --card-c:#a9cefc;
+  --card-highlight:#fffEfaac;
+  --card-edge:#f3faff;
+  --card-text:#122c55;
+  --card-muted:#274c77;
+  --coin-highlight:#f6fcff;
+  --coin-mid:#b6d1ed;
+  --coin-dark:#7c9bc0;
+  --coin-edge:#f4f8ff;
+  --coin-text:#2e517e;
+  --chart-tile:#f8fbff;
+  --chart-tile-text:#24456f;
+  --positive:#087959;
+}
+:root[data-theme=light] .auth-art em{background:linear-gradient(112deg,#2464bd,#3b91da);background-clip:text;-webkit-background-clip:text;color:transparent}
+:root[data-theme=light] .floating-finance-card{box-shadow:0 26px 44px #4d739d35,inset 0 1px 2px var(--card-highlight)}
+:root[data-theme=light] .floating-chart-card{box-shadow:0 18px 30px #4d739d25}
+:root[data-theme=light] .metrics article:nth-child(3) .metric-top span{color:var(--chart-expense);background:color-mix(in srgb,var(--chart-expense) 11%,transparent);border-color:color-mix(in srgb,var(--chart-expense) 23%,transparent)}
+:root[data-theme=light] .txicon.income{color:var(--chart-income)}
+:root[data-theme=light] .scene-card-chip{background:linear-gradient(140deg,#eef6ff,#a5bfdc,#e5f1ff)}
+:root[data-theme=light] .scene-card-chip i{background:#526b8b77}
+
+/* Original generated abstract glass wallpaper. A low-opacity layer lets the
+   pointer-controlled lighting remain visible and keeps all controls legible. */
+body:after{
+  background-image:url('./assets/ice-glass-wallpaper.webp');
+  background-size:cover;background-position:center bottom;background-repeat:no-repeat;
+  opacity:.24;filter:brightness(.49) saturate(1.24);mask-image:none;
+}
+:root[data-theme=light] body:after{opacity:.76;filter:none}
+.auth-art:after{
+  background-image:url('./assets/ice-glass-wallpaper.webp');
+  background-size:cover;background-position:68% bottom;background-repeat:no-repeat;
+  opacity:.29;filter:brightness(.48) saturate(1.25);mask-image:none;
+}
+:root[data-theme=light] .auth-art:after{opacity:.74;filter:none}
+:root[data-theme=light] .auth-art:before{z-index:0;opacity:.58}
+:root[data-theme=light] .auth-art .logo,:root[data-theme=light] .finance-scene{position:relative;z-index:1}
+:root[data-theme=light] .auth-form form{background:rgba(255,255,255,.93)}
+@media(max-width:760px){body:after{background-position:67% bottom}:root[data-theme=light] body:after{opacity:.63}.auth-art:after{background-position:62% bottom}}
