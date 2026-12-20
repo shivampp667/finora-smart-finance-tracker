@@ -41,3 +41,12 @@ Optional: commit the generated package-lock.json if adopting the tested dependen
 - Spending categories retain their assigned color when other categories are filtered out.
 
 The updated Vite production build succeeded; it reports the existing large-chunk warning. Browser, mobile and account-mode regression checks still need to be performed. This archive preserves the original backend.
+
+## Frost Glass edition (latest)
+- Dark theme: graphite materials, cobalt-blue controls and cool silver decorative rupee tokens.
+- Light theme: pearl-white surfaces, champagne and bronze controls, warm golden 3D card and tokens.
+- Both modes affect the login scene, charts, panels, navigation, modal and pointer-controlled ambient lighting.
+- Original Finora dashboard with rounded translucent panels, floating sidebar, sticky translucent header and system-font typography.
+- Mobile menu now has a dismissible backdrop and accessible expanded state; active navigation is announced.
+- This is an original finance application design, not a reproduction of an Apple product.
+- Production build succeeded on 2026-12-20. Existing large bundle warning remains; browser visual and authenticated account regression checks have not been performed.
